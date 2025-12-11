@@ -1,0 +1,5 @@
+{
+  "name": "Simple CRM Placeholder",
+  "description": "A modern React application serving as a simple CRM dashboard. It uses Local Storage for data persistence to track client contacts and tasks, simulating a backend connection like Firebase Firestore.",
+  "requestFramePermissions": []
+}
