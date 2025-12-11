@@ -5,7 +5,7 @@
 
 ## 🚀 Live Demo
 
-Experience the application live at: **[doodax.com](https://doodax.com)** 🚀
+Experience the application live at: **[doodax.com](https://doodax.com/tools/simple-crm-dashboard/index.html)** 🚀
 
 ## Overview
 
