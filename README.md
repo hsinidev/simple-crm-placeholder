@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Simple Crm Placeholder
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Simple%20Crm%20Placeholder&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Simple Crm Placeholder Header Banner" />
+
+  <h1>🚀 Simple Crm Placeholder</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/simple-crm-placeholder"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Simple Crm Placeholder** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -32,99 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Simple CRM - Modern Client Management Dashboard
-
-
-## 🚀 Live Demo
-
-Experience the application live at: **[doodax.com](https://doodax.com/tools/simple-crm-dashboard/index.html)** 🚀
-
-## Overview
-
-**Simple CRM** is a high-performance, single-page React application designed to streamline client relationship management for small businesses and freelancers. Built with a focus on user experience (UX) and clean code, it demonstrates the power of modern web technologies without the need for a complex backend infrastructure.
-
-The application leverages the browser's **Local Storage** to persist data, effectively simulating a database connection (like Firebase Firestore) while ensuring total data privacy on the client side.
-
-## Key Features
-
-*   **📱 Fully Responsive Interface:** A "mobile-first" design ensures seamless operation across desktops, tablets, and smartphones.
-*   **✨ Modern Cosmic UI:** Features an immersive, animated nebula background with glassmorphism effects for a premium user feel.
-*   **🛠️ Complete CRUD Operations:** Create, Read, Update, and Delete contacts and tasks with intuitive modal interactions.
-*   **💾 Local Data Persistence:** Instant save/load functionality using Local Storage API.
-*   **🔍 SEO Optimized:** Includes comprehensive Schema.org JSON-LD, meta tags, and semantic HTML structure.
-*   **⚡ High Performance:** Built on Vite + React 19 for lightning-fast load times.
-
-## Project Structure
-
-```
-simple-crm/
-├── public/                 # Static assets
-│   ├── favicon.svg         # App Icon
-│   ├── robots.txt          # Crawler instructions
-│   ├── sitemap.xml         # Site map
-│   └── index.html          # HTML Entry point
-├── src/
-│   ├── components/         # React Components
-│   │   ├── CRMTool.tsx     # Main Dashboard Logic
-│   │   └── ThemeLayout.tsx # Layout, Modal & Background System
-│   ├── utils/              # Utilities
-│   │   ├── LocalStorageManager.ts
-│   │   └── SeoArticle.tsx  # Long-form content component
-│   ├── App.tsx             # Root Component
-│   ├── index.tsx           # Entry File
-│   └── types.ts            # TypeScript Definitions
-└── README.md               # Project Documentation
-```
-
-## Getting Started
-
-### Prerequisites
-- Node.js (v16.0.0 or higher)
-- npm or yarn
-
-### Installation
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/hsinidev/simple-crm.git
-    cd simple-crm
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-
-3.  **Run Development Server:**
-    ```bash
-    npm run start
-    ```
-
-4.  **Build for Production:**
-    ```bash
-    npm run build
-    ```
-
-## Technology Stack
-
--   **Frontend Library:** React 19
--   **Language:** TypeScript
--   **Styling:** Tailwind CSS
--   **State Management:** React Hooks (`useState`, `useEffect`, `useCallback`)
--   **Storage:** Window.localStorage
-
-## Contributing
-
-Contributions are welcome! Please fork the repository and create a pull request with your features or fixes.
-
-
-
----
-**Powered by [HSINI MOHAMED](https://github.com/hsinidev)**
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
